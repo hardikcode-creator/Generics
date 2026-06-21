@@ -4,6 +4,24 @@ public class Generics02 {
 	static void main() {
 		Pair<String, Integer> person = new Pair<>("Hardik", 22);
 		System.out.println(person);
+
+		Derived obj1 = new Derived(1, 2);
+		System.out.print(obj1.getValue1());
+	}
+}
+
+class Derived extends Pair<Integer, Integer>{
+	public Derived(Integer a, Integer b){
+		super(a, b);
+	}
+
+	@Override
+	public Integer getValue1(){
+		return this.value1 + 1;
+	}
+
+	static void main() {
+
 	}
 }
 
